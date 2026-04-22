@@ -13,8 +13,8 @@
   --lavender: #e4d8ff;
   --text: #3e3a3a;
   --text-sub: #7a6f6a;
-  --accent: #ff8f6b;
-  --accent-strong: #ff6f49;
+  --accent: #e58666;
+  --accent-strong: #8a3f31;
 
   /* 形状 */
   --radius-lg: 28px;
@@ -80,6 +80,32 @@ dl {
   list-style: none;
 }
 
+/* キーボード利用者向けの本文スキップ */
+.skip-link {
+  position: absolute;
+  left: 12px;
+  top: -52px;
+  z-index: 100;
+  background: #ffffff;
+  color: var(--text);
+  border-radius: 999px;
+  padding: 10px 16px;
+  box-shadow: var(--shadow-softer);
+  font-weight: 700;
+}
+
+.skip-link:focus-visible {
+  top: 12px;
+}
+
+a:focus-visible,
+summary:focus-visible,
+[tabindex]:focus-visible {
+  outline: 3px solid var(--accent-strong);
+  outline-offset: 3px;
+  border-radius: 10px;
+}
+
 /* =========================================================
    ヘッダー
    ========================================================= */
@@ -135,7 +161,7 @@ dl {
 
 .site-nav .nav-cta {
   background: var(--accent);
-  color: #fff;
+  color: var(--text);
 }
 
 .site-nav .nav-cta:hover {
@@ -303,7 +329,7 @@ dl {
 
 .btn-primary {
   background: var(--accent);
-  color: #fff;
+  color: var(--text);
   box-shadow: var(--shadow-soft);
 }
 
@@ -670,6 +696,10 @@ dl {
    レスポンシブ
    ========================================================= */
 @media (max-width: 768px) {
+  html {
+    scroll-padding-top: 132px;
+  }
+
   .site-header {
     flex-direction: column;
     align-items: flex-start;
@@ -683,6 +713,26 @@ dl {
   .site-nav a {
     padding: 6px 10px;
     font-size: 0.85rem;
+  }
+
+  .facts-grid,
+  .feature-grid,
+  .life-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-cta,
+  .contact-actions {
+    flex-direction: column;
+    align-items: stretch;
+    max-width: 320px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-cta .btn,
+  .contact-actions .btn {
+    width: 100%;
   }
 
   .admissions-list li {
