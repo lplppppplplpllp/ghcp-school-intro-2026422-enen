@@ -17,3 +17,16 @@ git revert HEAD
 ```
 
 > すでに push 済みのコミットは、基本的に `git revert` を推奨。
+
+## 紹介ページの公開URL
+
+- GitHub Pages: https://lplppppplplpllp.github.io/ghcp-school-intro-2026422-enen/
+
+## ローカル確認
+
+```bash
+python3 -m http.server 8000
+```
+
+- 日本語: http://localhost:8000/
+- 英語: http://localhost:8000/en/

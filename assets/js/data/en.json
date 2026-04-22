@@ -1,0 +1,136 @@
+{
+  "meta": {
+    "title": "Kamiyama School Intro (Unofficial)",
+    "description": "An unofficial introduction page for Kamiyama School with mission, curriculum, student life, and admissions overview.",
+    "descriptionShort": "Unofficial introduction page for Kamiyama School."
+  },
+  "site": {
+    "brand": "Kamiyama School"
+  },
+  "nav": {
+    "skip": "Skip to content",
+    "menu": "Menu",
+    "menuAria": "Toggle navigation",
+    "language": "Language switch",
+    "home": "Home",
+    "mission": "Mission",
+    "curriculum": "Curriculum",
+    "campus": "Campus",
+    "life": "Student Life",
+    "admissions": "Admissions",
+    "access": "Access",
+    "contact": "Contact"
+  },
+  "hero": {
+    "badge": "UNOFFICIAL INTRODUCTION",
+    "title": "We foster people who can create things and initiate change through technology, design, and entrepreneurship.",
+    "lead": "A concise overview of Kamiyama School's learning model and student life based on public information.",
+    "notice": "This website is an unofficial introduction page created from publicly available information.",
+    "ctaPrimary": "Explore the school",
+    "ctaSecondary": "Visit official site"
+  },
+  "mission": {
+    "kicker": "Mission / About",
+    "title": "Learning to build the future from Kamiyama, Tokushima",
+    "body": "Kamiyama School is a private college of technology in Kamiyama Town, Tokushima. Opened in 2023, it offers a five-year integrated program.",
+    "fact1": {
+      "title": "Kamiyama, Tokushima",
+      "body": "A field where nature and technology coexist for hands-on exploration."
+    },
+    "fact2": {
+      "title": "Opened in 2023",
+      "body": "A new model of higher technical education for the next generation."
+    },
+    "fact3": {
+      "title": "Five-year program",
+      "body": "Theory and implementation are learned together through projects."
+    }
+  },
+  "curriculum": {
+    "kicker": "Curriculum",
+    "title": "Three pillars: Technology, Design, Entrepreneurship",
+    "body": "The curriculum spans problem discovery, prototyping, and social implementation.",
+    "pillar1": {
+      "title": "Technology",
+      "body": "Programming, data, AI, and hardware through implementation-first learning."
+    },
+    "pillar2": {
+      "title": "Design",
+      "body": "Shape value through user-centered thinking and narrative design."
+    },
+    "pillar3": {
+      "title": "Entrepreneurship",
+      "body": "Run hypothesis loops and deliver projects into society."
+    }
+  },
+  "campus": {
+    "kicker": "Campus",
+    "title": "A campus embraced by nature",
+    "body": "A location where mountain landscapes and local culture overlap. Photos use Unsplash placeholders.",
+    "image1": {
+      "alt": "Forest and campus atmosphere"
+    },
+    "image2": {
+      "alt": "Wood architecture on campus"
+    },
+    "image3": {
+      "alt": "Landscape around Kamiyama"
+    },
+    "image4": {
+      "alt": "Collaborative student activity"
+    }
+  },
+  "life": {
+    "kicker": "Student Life / Dormitory",
+    "title": "Boarding life creates deep learning and collaboration",
+    "body": "Learning continues beyond classes. Living with peers from diverse backgrounds builds collaborative strength.",
+    "point1": {
+      "title": "Shared living",
+      "body": "Daily communication and mutual support become the basis of teamwork."
+    },
+    "point2": {
+      "title": "Continuous projects",
+      "body": "Students can keep building ideas during evenings and weekends."
+    }
+  },
+  "admissions": {
+    "kicker": "Admissions",
+    "title": "Overview and FAQ",
+    "body": "Please check the official site for the latest schedule and requirements.",
+    "faq1": {
+      "q": "How can I apply?",
+      "a": "Application requirements, documents, and deadlines are listed on the official admissions page."
+    },
+    "faq2": {
+      "q": "What support is available in dorm life?",
+      "a": "Students build stable daily and study rhythms through a collaborative boarding environment."
+    },
+    "faq3": {
+      "q": "Are there briefing sessions?",
+      "a": "Please refer to official announcements for online and on-site event schedules."
+    },
+    "officialButton": "See official admissions info"
+  },
+  "access": {
+    "kicker": "Access",
+    "title": "Access to Kamiyama Town",
+    "body": "The map is for area reference. Please verify details on the official website before visiting.",
+    "mapTitle": "Map of Kamiyama"
+  },
+  "contact": {
+    "kicker": "Contact",
+    "title": "Contact",
+    "body": "This page is unofficial. Please use the official contact channel for formal inquiries.",
+    "officialTitle": "Official contact",
+    "officialBody": "Find the latest information on admissions, events, and school updates on the official site.",
+    "officialButton": "Go to official contact",
+    "githubTitle": "GitHub",
+    "githubBody": "You can inspect the source code of this unofficial page here.",
+    "githubButton": "View repository"
+  },
+  "footer": {
+    "unofficial": "This website is an unofficial introduction page created from publicly available information.",
+    "sourceLabel": "Source:",
+    "github": "View source on GitHub"
+  }
+}
